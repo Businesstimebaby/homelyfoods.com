@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homely Foods</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff8f0;
+      color: #333;
+    }
+    header {
+      background-color: #ff7043;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    .hero {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: url('https://images.unsplash.com/photo-1504754524776-8f4f37790ca0') center/cover no-repeat;
+      color: white;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+    }
+    .hero button {
+      background-color: #ff7043;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .menu {
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    .menu h2 {
+      color: #ff7043;
+    }
+    .menu-items {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    .item {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 1rem;
+    }
+    .item img {
+      width: 100%;
+      border-radius: 10px;
+      height: 160px;
+      object-fit: cover;
+    }
+    .item h3 {
+      margin: 0.5rem 0 0.25rem;
+    }
+    .about, .contact {
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    .about {
+      background-color: #fff0e6;
+    }
+    .contact a {
+      color: #ff7043;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #ff7043;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Homely Foods</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Fresh, Homemade Goodness</h2>
+    <p>Delicious treats made with love and care</p>
+    <button onclick="window.location.href='mailto:smallrishik@gmail.com'">Order Now</button>
+  </section>
+
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="Donuts">
+        <h3>Donuts</h3>
+        <p>Soft and sweet homemade donuts.</p>
+        <p><strong>$2.00</strong></p>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1590080875832-13bdb0945b4b" alt="Cookies">
+        <h3>Cookies</h3>
+        <p>Freshly baked cookies with a perfect crunch.</p>
+        <p><strong>$1.50</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>At Homely Foods, we bring you homemade freshness right from our kitchen. Our passion for quality and authentic taste ensures every bite feels like home.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Reach out at <a href="mailto:smallrishik@gmail.com">smallrishik@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Homely Foods. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
